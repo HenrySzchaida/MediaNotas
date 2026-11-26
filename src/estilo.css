@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff;
+}
+
+.container {
+  width: 100%;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 24px;
+  color: #222;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  border: 1px solid #777;
+  min-width: 950px;
+}
+
+.table th {
+  color: azure;
+  background-color: blue;
+}
+
+.table th,
+.table td {
+  padding: 8px;
+  border: 1px solid #777;
+  white-space: nowrap;
+}
+
+.table input {
+  width: 85px;
+  max-width: 100%;
+  padding: 5px;
+  text-align: center;
+}
+
+button {
+  background-color: blue;
+  color: azure;
+  margin: 0 5px;
+  cursor: pointer;
+  padding: 7px 12px;
+  border: 1px solid blue;
+  border-radius: 2px;
+}
+
+button:hover {
+  background-color: azure;
+  color: blue;
+}
+
+.media,
+.resultado {
+  display: inline-block;
+  min-width: 65px;
+  padding: 5px;
+  color: white;
+}
+
+.aprovado {
+  background-color: dodgerblue;
+}
+
+.reprovado {
+  background-color: red;
+}
+
+.acoes {
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 16px 8px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}
